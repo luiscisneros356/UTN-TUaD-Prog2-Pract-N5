@@ -1,3 +1,3 @@
-💻 Programación 2 Tecnicatura Universitaria en Programación 📍 Universidad Tecnológica Nacional ✨ Estudiante Nombre: Luis Cisneros Comisión: M2025-11 📂 Descripción del Repositorio. Este repositorio almacena el trabajo práctico N°4 de la materia Programación 2, realizado en Java, donde se realizan ejercitacion sobre UMÑ.
+💻 Programación 2 Tecnicatura Universitaria en Programación 📍 Universidad Tecnológica Nacional ✨ Estudiante Nombre: Luis Cisneros Comisión: M2025-11 📂 Descripción del Repositorio. Este repositorio almacena el trabajo práctico N°5 e la materia Programación 2, realizado en Java, donde se realizan ejercitacion sobre UML
 
 Incluye ejercicios básicos para practicar conceptos fundamentales del lenguaje, la POO y diagramas UML
